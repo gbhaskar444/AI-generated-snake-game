@@ -1,0 +1,6 @@
+{
+  "name": "Neon Beats & Bites",
+  "description": "A neon-themed web app combining a Snake game with an AI-generated music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
